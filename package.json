@@ -1,0 +1,50 @@
+{
+  "name": "asn1-pki",
+  "version": "1.0.0",
+  "description": "Zero-dependency ASN.1 DER parser/encoder, X.509 & PKCS#10 CSR inspector, CA/Browser Forum linter, and WebCrypto CSR builder.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "asn1-pki": "bin/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "bin/cli.js",
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "asn1",
+    "der",
+    "x509",
+    "csr",
+    "pkcs10",
+    "pki",
+    "tls",
+    "certificate",
+    "cli"
+  ],
+  "author": "Bastien Sulyan <contact@sunasty.com> (https://sunasty.com)",
+  "license": "MIT",
+  "homepage": "https://sunasty.com/csr-decoder/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sunasty-labs/asn1-pki.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sunasty-labs/asn1-pki/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

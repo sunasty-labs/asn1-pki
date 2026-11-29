@@ -1,0 +1,36 @@
+{
+  "title": "sunasty-labs/asn1-pki: Zero-dependency ASN.1/DER, X.509 & PKCS#10 CSR Inspector",
+  "description": "Zero-dependency ASN.1 DER parser/encoder, X.509 & PKCS#10 CSR inspector, CA/Browser Forum linter, and WebCrypto CSR builder.",
+  "creators": [
+    {
+      "name": "Sulyan, Bastien",
+      "affiliation": "Sunasty Labs"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "asn1",
+    "der",
+    "x509",
+    "csr",
+    "pkcs10",
+    "pki",
+    "tls",
+    "certificate",
+    "cli"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://sunasty.com/csr-decoder/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/sunasty-labs/asn1-pki",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ],
+  "upload_type": "software"
+}

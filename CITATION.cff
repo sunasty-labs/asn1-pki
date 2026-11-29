@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Sulyan"
+    given-names: "Bastien"
+    affiliation: "Sunasty Labs"
+title: "asn1-pki"
+version: 1.0.0
+date-released: 2026-11-29
+url: "https://sunasty.com/csr-decoder/"
+repository-code: "https://github.com/sunasty-labs/asn1-pki"
+license: MIT
+keywords:
+  - "asn1"
+  - "der"
+  - "x509"
+  - "csr"
+  - "pkcs10"
+  - "pki"
+  - "tls"
+  - "certificate"
+  - "cli"
