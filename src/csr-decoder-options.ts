@@ -526,7 +526,7 @@ function decodeCertificateNode(
  */
 export function decodePkiInput(
   input: string | Uint8Array,
-  nowMs = Date.now(),
+  nowMs: number = Date.now(),
 ): DecodedPkiArtifact[] {
   const blocks = autoDetectPemOrDer(input);
   const results: DecodedPkiArtifact[] = [];
