@@ -1,0 +1,13 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "asn1-pki",
+  "description": "Zero-dependency ASN.1 DER parser/encoder, X.509 & PKCS#10 CSR inspector, CA/Browser Forum linter, and WebCrypto CSR builder.",
+  "excludeFolders": ["src", "test", "tests", "dist", "coverage", "node_modules", ".github", "skills"],
+  "excludeFiles": ["CHANGELOG.md", "LICENSE", "LICENSE.md", "SECURITY.md", "SKILL.md"],
+  "rules": [
+    "Use named ESM imports from 'asn1-pki'; CommonJS require() is not supported.",
+    "decodePkiInput(input) always returns an array DecodedPkiArtifact[] even when a single PEM or DER item is passed.",
+    "Use generateCsrWithWebCrypto(input, subtle?) and computeFingerprints(derBytes, spkiDerBytes, subtle?) in runtimes supporting WebCrypto SubtleCrypto.",
+    "Performs local decoding and CA/B Forum linting only; never executes OCSP/CRL network requests or OS root-store chain verification."
+  ]
+}
