@@ -1,12 +1,12 @@
 /**
  * asn1-parser.ts — Pure TypeScript ASN.1 DER decoder, encoder, OID dictionary,
- * and PEM/DER converter for `/csr-decoder`.
+ * and PEM/DER converter.
  *
  * Supports Universal tags (INTEGER, BIT STRING, OCTET STRING, NULL,
  * OBJECT IDENTIFIER, UTF8String, PrintableString, IA5String, UTCTime,
  * GeneralizedTime, SEQUENCE, SET) and Context-specific tags ([0]..[3]).
  *
- * Zero external dependencies — 100% unit-tested in Vitest.
+ * Zero external dependencies — pure runtime-agnostic TypeScript.
  */
 import { base64ToBytes as coreBase64ToBytes, bytesToBase64, bytesToHex as coreBytesToHex, } from './internal/base64url.js';
 import { concatBytes } from './internal/binary.js';

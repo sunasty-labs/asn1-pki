@@ -5,9 +5,9 @@
   "excludeFolders": ["src", "test", "tests", "dist", "coverage", "node_modules", ".github", "skills"],
   "excludeFiles": ["CHANGELOG.md", "LICENSE", "LICENSE.md", "SECURITY.md", "SKILL.md"],
   "rules": [
-    "Use named ESM imports from 'asn1-pki'; CommonJS require() is not supported.",
+    "Install via npm ('asn1-pki') or JSR ('@sunasty/asn1-pki') using named ESM imports only; CommonJS require() is not supported.",
     "decodePkiInput(input) always returns an array DecodedPkiArtifact[] even when a single PEM or DER item is passed.",
-    "Use generateCsrWithWebCrypto(input, subtle?) and computeFingerprints(derBytes, spkiDerBytes, subtle?) in runtimes supporting WebCrypto SubtleCrypto.",
+    "Pass [{ label, pemOrDer }] (not { input }) to matchPkiArtifacts(items, subtle?); pemOrDer accepts PEM string or DER Uint8Array across certs, CSRs, and unencrypted private/public keys.",
     "Performs local decoding and CA/B Forum linting only; never executes OCSP/CRL network requests or OS root-store chain verification."
   ]
 }

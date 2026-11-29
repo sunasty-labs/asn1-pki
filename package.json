@@ -1,6 +1,6 @@
 {
   "name": "asn1-pki",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Zero-dependency ASN.1 DER parser/encoder, X.509 & PKCS#10 CSR inspector, CA/Browser Forum linter, and WebCrypto CSR builder.",
   "type": "module",
   "main": "./dist/index.js",

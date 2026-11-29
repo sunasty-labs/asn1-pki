@@ -1,9 +1,9 @@
 /**
  * csr-decoder-options.ts — Pure X.509 SSL Certificate & PKCS#10 CSR inspector,
  * CA/Browser Forum linter, PKCS#10 CSR builder, OpenSSL CLI generator, and
- * SPKI Key Matcher for `/csr-decoder`.
+ * SPKI Key Matcher.
  *
- * Zero external dependencies — 100% unit-tested in Vitest.
+ * Zero external dependencies — pure runtime-agnostic TypeScript.
  */
 import { type Asn1Node } from './asn1-parser.js';
 export type CsrDecoderTab = 'decode' | 'generate' | 'match';
@@ -120,7 +120,7 @@ export declare function extractSpkiBytesFromPemOrDer(input: string | Uint8Array)
 /** Compares multiple PEM/DER items (Cert, CSR, Key) by their SPKI SHA-256 digest. */
 export declare function matchPkiArtifacts(items: ReadonlyArray<{
     label: string;
-    pemOrDer: string;
+    pemOrDer: string | Uint8Array;
 }>, subtle?: SubtleCrypto): Promise<{
     allMatch: boolean;
     entries: Array<{

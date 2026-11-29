@@ -69,12 +69,14 @@ test('generates WebCrypto ECDSA-P256 CSR, computes fingerprints, and matches SPK
 
   const match = await matchPkiArtifacts(
     [
-      { label: 'CSR', pemOrDer: generated.csrPem },
+      { label: 'CSR-PEM', pemOrDer: generated.csrPem },
+      { label: 'CSR-DER', pemOrDer: decoded.derBytes },
       { label: 'Key', pemOrDer: generated.privateKeyPem },
     ],
     subtle,
   );
   assert.equal(match.allMatch, true);
+  assert.equal(match.entries.length, 3);
 });
 
 test('CLI inspects built-in CSR and Certificate samples in JSON mode', () => {

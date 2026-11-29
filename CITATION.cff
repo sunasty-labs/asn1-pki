@@ -5,7 +5,7 @@ authors:
     given-names: "Bastien"
     affiliation: "Sunasty Labs"
 title: "asn1-pki"
-version: 1.0.0
+version: 1.0.2
 date-released: 2026-11-29
 url: "https://sunasty.com/csr-decoder/"
 repository-code: "https://github.com/sunasty-labs/asn1-pki"

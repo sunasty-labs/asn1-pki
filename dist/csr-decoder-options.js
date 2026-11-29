@@ -1,9 +1,9 @@
 /**
  * csr-decoder-options.ts — Pure X.509 SSL Certificate & PKCS#10 CSR inspector,
  * CA/Browser Forum linter, PKCS#10 CSR builder, OpenSSL CLI generator, and
- * SPKI Key Matcher for `/csr-decoder`.
+ * SPKI Key Matcher.
  *
- * Zero external dependencies — 100% unit-tested in Vitest.
+ * Zero external dependencies — pure runtime-agnostic TypeScript.
  */
 import { formatIpv6Rfc5952 } from './internal/ip-address.js';
 import { autoDetectPemOrDer, bytesToHex, decodeOid, encodeDerBitString, encodeDerContextTag, encodeDerInteger, encodeDerNull, encodeDerOctetString, encodeDerOid, encodeDerPrintableString, encodeDerSequence, encodeDerSet, encodeDerTlv, encodeDerUtcTime, encodeDerUtf8String, encodePemBlock, parseDerTree, resolveOidName, } from './asn1-parser.js';
