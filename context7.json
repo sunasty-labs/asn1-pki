@@ -1,9 +1,26 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/sunasty-labs/asn1-pki",
+  "public_key": "pk_U16dvabCnp1AOHnOlbmeM",
   "projectTitle": "asn1-pki",
   "description": "Zero-dependency ASN.1 DER parser/encoder, X.509 & PKCS#10 CSR inspector, CA/Browser Forum linter, and WebCrypto CSR builder.",
-  "excludeFolders": ["src", "test", "tests", "dist", "coverage", "node_modules", ".github", "skills"],
-  "excludeFiles": ["CHANGELOG.md", "LICENSE", "LICENSE.md", "SECURITY.md", "SKILL.md"],
+  "excludeFolders": [
+    "src",
+    "test",
+    "tests",
+    "dist",
+    "coverage",
+    "node_modules",
+    ".github",
+    "skills"
+  ],
+  "excludeFiles": [
+    "CHANGELOG.md",
+    "LICENSE",
+    "LICENSE.md",
+    "SECURITY.md",
+    "SKILL.md"
+  ],
   "rules": [
     "Install via npm ('asn1-pki') or JSR ('@sunasty/asn1-pki') using named ESM imports only; CommonJS require() is not supported.",
     "decodePkiInput(input) always returns an array DecodedPkiArtifact[] even when a single PEM or DER item is passed.",
